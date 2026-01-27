@@ -1,3 +1,5 @@
+from flask import send_from_directory
+import os
 from flask import Flask, request, jsonify
 from flask_cors import CORS
 import os
@@ -130,3 +132,10 @@ def summarize_live():
 if __name__ == "__main__":
     print("🚀 SERVER RUNNING: http://localhost:5001")
     app.run(port=5001, debug=True)
+@app.route("/")
+def serve_frontend():
+    return send_from_directory("../frontend/build", "index.html")
+
+@app.route("/<path:path>")
+def serve_static_files(path):
+    return send_from_directory("../frontend/build", path)

@@ -1,5 +1,7 @@
- flask
+flask
 flask-cors
 requests
 python-dotenv
+gunicorn
 deep-translator
+
