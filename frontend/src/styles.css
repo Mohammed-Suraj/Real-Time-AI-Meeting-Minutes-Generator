@@ -1,0 +1,456 @@
+ 
+/* ULTIMATE INDUSTRIAL B&W DESIGN SYSTEM */
+
+:root {
+  --bg-deep: #0a0a0a;
+  --card-white: #ffffff;
+  --text-primary: #000;
+  --text-secondary: #444;
+  --accent-blue: #007aff;
+  --border-subtle: rgba(0, 0, 0, 0.08);
+  --shadow-premium: 0 25px 60px rgba(0, 0, 0, 0.08);
+  --radius-apple: 12px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-color: var(--bg-deep);
+  color: #fff;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ⚪ BRAND BAR (PURE APPLE) */
+.brand-bar {
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(30px);
+  color: #000;
+  padding: 0 60px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border-subtle);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.brand-wrap {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-svg {
+  width: 26px;
+  height: 26px;
+  stroke: #000;
+}
+
+.brand-bar h1 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.brand-mono {
+  font-weight: 400;
+  opacity: 0.4;
+}
+
+.status-badge {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #555;
+}
+
+.reliability-tag {
+  background: rgba(0, 0, 0, 0.05);
+  padding: 5px 12px;
+  border-radius: 4px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ccc;
+}
+
+.dot.active {
+  background: #34c759;
+  box-shadow: 0 0 15px rgba(52, 199, 89, 0.7);
+}
+
+/* ⚪ HERO COMPACT */
+.hero-compact {
+  text-align: center;
+  padding: 100px 20px 50px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.hero-compact h2 {
+  font-size: 3.2rem;
+  font-weight: 850;
+  letter-spacing: -0.06em;
+  margin-bottom: 20px;
+  background: linear-gradient(180deg, #fff 0%, #888 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-compact p {
+  color: #999;
+  font-size: 1.15rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.hero-subtext {
+  font-size: 0.8rem !important;
+  opacity: 0.5;
+  margin-top: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.stability-badge-lux {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 8px 18px;
+  border-radius: 40px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 25px 0;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ⚪ DASHBOARD TOOLBAR */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 60px 100px;
+  width: 100%;
+}
+
+.dashboard-toolbar {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  backdrop-filter: blur(10px);
+}
+
+.ui-select {
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+}
+
+.action-hub {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  border: none;
+}
+
+.btn-primary-stark {
+  background: #fff;
+  color: #000;
+}
+
+.btn-primary-stark:hover {
+  background: #fff;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.3);
+  transform: scale(1.02);
+}
+
+.btn-danger-soft {
+  background: rgba(255, 59, 48, 0.12);
+  color: #ff3b30;
+  border: 1px solid rgba(255, 59, 48, 0.2);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: #fff;
+}
+
+/* ⚪ SYNTHESIS OVERLAY */
+.synthesis-overlay {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.progress-track-wrapper {
+  width: 350px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 0 auto 15px;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: #fff;
+  transition: width 0.8s cubic-bezier(0, 0, 0, 1);
+}
+
+.status-caption {
+  font-size: 0.7rem;
+  color: #888;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+/* ⚪ WORKSPACE */
+.workspace-lux {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 40px;
+}
+
+.dashboard-panel {
+  background: var(--card-white);
+  color: var(--text-primary);
+  border-radius: var(--radius-apple);
+  overflow: hidden;
+  box-shadow: var(--shadow-premium);
+  display: flex;
+  flex-direction: column;
+  min-height: 650px;
+  border: 1px solid var(--border-subtle);
+}
+
+.panel-header {
+  padding: 25px 35px;
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.panel-header h3 {
+  font-size: 0.85rem;
+  font-weight: 850;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #000;
+  opacity: 0.9;
+}
+
+.active-glow {
+  font-size: 0.65rem;
+  font-weight: 800;
+  color: #34c759;
+  letter-spacing: 0.05em;
+  padding: 5px 12px;
+  background: rgba(52, 199, 89, 0.08);
+  border-radius: 20px;
+}
+
+.scroll-base {
+  padding: 35px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+/* ⚪ ENTRIES */
+.transcript-entry {
+  margin-bottom: 28px;
+}
+
+.entry-label {
+  font-size: 0.65rem;
+  font-weight: 850;
+  text-transform: uppercase;
+  color: #aaa;
+  margin-bottom: 8px;
+  display: block;
+  letter-spacing: 0.05em;
+}
+
+.entry-text {
+  font-size: 1.1rem;
+  font-weight: 450;
+  color: #111;
+  letter-spacing: -0.015em;
+  line-height: 1.5;
+}
+
+.synthesis-section {
+  margin-bottom: 35px;
+}
+
+.header-synthesized {
+  font-size: 0.85rem;
+  font-weight: 850;
+  margin-bottom: 15px;
+  color: #000;
+  letter-spacing: 0.02em;
+}
+
+.item-synthesized {
+  font-size: 1rem;
+  margin-bottom: 14px;
+  color: #333;
+  padding-left: 20px;
+  position: relative;
+  line-height: 1.6;
+}
+
+.item-synthesized::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 5px;
+  height: 5px;
+  background: #000;
+  border-radius: 50%;
+  opacity: 0.15;
+}
+
+.verification-status {
+  font-size: 0.6rem;
+  font-weight: 850;
+  text-transform: uppercase;
+  color: #ccc;
+  margin-top: 30px;
+  letter-spacing: 0.15em;
+}
+
+.placeholder-lux {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ccc;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+/* ⚪ ANIMATIONS */
+.animate-in {
+  animation: slideUp 1s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.delay-1 {
+  animation-delay: 0.15s;
+}
+
+.fade-in-item {
+  animation: fadeIn 0.6s ease-out both;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(-15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ⚪ FOOTER STARK */
+.footer-stark {
+  background: #fff;
+  color: #000;
+  padding: 60px 0;
+  border-top: 1px solid var(--border-subtle);
+  margin-top: auto;
+}
+
+.footer-text {
+  font-size: 0.85rem;
+  font-weight: 700;
+  opacity: 0.4;
+  letter-spacing: 0.01em;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+  .workspace-lux {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    padding: 0 30px 80px;
+  }
+
+  .brand-bar {
+    padding: 0 30px;
+  }
+
+  .hero-compact h2 {
+    font-size: 2.5rem;
+  }
+}
