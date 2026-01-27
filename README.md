@@ -4,6 +4,7 @@ A real-time AI-powered web application that captures live meeting audio, convert
 Built for modern virtual meetings, this tool helps automate documentation and reduce manual note-taking using speech recognition + AI summarization.
 
 Designed for:
+
 Online meeting transcription
 
 AI-generated meeting summaries
@@ -13,6 +14,7 @@ Easy to use and downlaod as pdf
 Productivity automation
 
 Daily Process for final outcome:
+
 Day 1:
 
 Project idea finalized
@@ -70,17 +72,28 @@ Download summaries as PDF
 Reset session
 View transcript & summary on a single live dashboard
 
-----Key Features
+----Key Features:
+
 ✔ Real-time live transcription
+
 ✔ Audio upload transcription
+
 ✔ AI meeting summary generator
+
 ✔ Extracts Key Points / Decisions / Action Items
+
 ✔ Speaker-aware transcript (if supported)
+
 ✔ Single-page dashboard — no redirects
+
 ✔ Fast processing (20s timeout safe mode)
+
 ✔ Modern black-and-white SaaS UI
+
 ✔ PDF export
+
 ✔ Error-safe fallback system
+
 ---Tech Stack:
 
 Frontend:
